@@ -1,1 +1,2 @@
-Note: The wiki is about OS-GH, so please stay on topic.
+* [OS-GH License](OS-GH-License)
+* [OS-GH](OS-GH)
