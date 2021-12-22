@@ -20,3 +20,4 @@ get arrested.
 
 ©️ 2021 OS-GH. All rights reserved.
 ```
+<div align=right><a href=https://GitHub.com/OS-GH/osgh/COPYING>See COPYING file</a></div>
