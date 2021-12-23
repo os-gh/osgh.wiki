@@ -1,4 +1,4 @@
-<title>OS-GH Wiki</title>
+
 <div align=center>
   <h3><a href=https://os-gh.github.io>OS-GH</a> is MS-DOS Aligned to Git for Your Project Needs.</h3>
   Whether You are New to Git or an Experienced User, OS-GH can Help You with Your Project Building.
