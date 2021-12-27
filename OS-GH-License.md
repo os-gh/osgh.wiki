@@ -20,5 +20,5 @@ get arrested.
 
 ©️ 2021 OS-GH. All rights reserved.
 ```
-Any OS-GH project other than OS-GH uses the Apache License 2.0, excluding GHScript, which uses MIT.<div align=right><a href=https://GitHub.com/OS-GH/osgh/blob/main/COPYING>See COPYING file</a></div>
+Any OS-GH project other than OS-GH uses the Apache License 2.0, excluding [GHScript](GHScript), which uses MIT, and the [AP checker + screen](Anti-Piracy-Measures) which uses a modified version of the OS-GH License.<div align=right><a href=https://GitHub.com/os-gh/osgh/blob/main/COPYING>See COPYING file</a></div>
 
