@@ -23,4 +23,9 @@ Your computer has been locked due to this illegal action.
 Thanks for using OS-GH.
 SHUT DOWN AND REPORT NOW!
 ```
-
+#### Alternate AP screen (BIOS/UEFI manager)
+```
+It is a serious crime to pirate OS-GH.
+This computer can no longer be used.
+Please shut down now.
+```
