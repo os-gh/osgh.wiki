@@ -13,4 +13,4 @@
 ## Welcome to the wiki!
 This wiki holds documentation on OS-GH ([website](https://os-gh.github.io)). You can help document OS-GH better by editing! Note: a new issue will be opened every time an edit is made.
 ***
-:electron: *Psst! There's a read-only [GHScript Wiki](/os-gh/GHScript/wiki).*
+:electron: ***Psst! There's a read-only [GHScript Wiki](/os-gh/GHScript/wiki).***
