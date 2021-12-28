@@ -7,3 +7,5 @@
 ***
 * [OS-GH License](OS-GH-License)
 * [OS-GH](OS-GH)
+* [GHScript](GHScript)
+* [AP Measures](Anti-Piracy-Measures)
