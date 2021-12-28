@@ -1,3 +1,1 @@
-OS-GH is an operating system allowing users to use only an OS to contribute to GitHub.
-
-_This article is a stub. You can help the OS-GH Wiki by expanding it._
+OS-GH is an operating system allowing users to use only an OS to contribute to GitHub. It was started to be developed in 2021, but is still WIP. Users can program their own apps on the system, using [GHScript](GHScript). OS-GH is similar to [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS), a discontinued OS on the same command line.
