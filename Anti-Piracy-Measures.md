@@ -10,7 +10,7 @@ To access this computer, select an option.
 If you do not have WiFi, we will lock you down during the check.
 ```
 ### AP screen
-This screen appears when the computer was no longer able to use the OS-GH unix shell due to a failure of the Anti-Piracy Checker. In this screen, the user is invited to report their computer as well as any pirated CD-installed software on the system.
+This screen appears when the computer was no longer able to use the OS-GH unix shell due to a failure of the Anti-Piracy Checker. In this screen, the user is invited to report their computer as well as any pirated CD-installed software on the system. The screen also operates [on the BIOS or UEFI manager](#alternate-ap-screen-biosuefi-manager).
 
 This screen displays the following:
 ```
