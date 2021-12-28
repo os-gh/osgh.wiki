@@ -9,3 +9,6 @@
 * [OS-GH](OS-GH)
 * [GHScript](GHScript)
 * [Anti-Piracy Measures](Anti-Piracy-Measures)
+***
+## Welcome to the wiki!
+This wiki holds documentation on OS-GH ([website](https://os-gh.github.io)). You can help document OS-GH better by editing! Note: a new issue will be opened every time an edit is made.
