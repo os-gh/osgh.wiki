@@ -10,3 +10,5 @@ Hello World can be your first idea for making an OS-GH app.
 ```
 display("Hello World")
 ```
+## Sharing scripts
+Users can share scripts on [GHScript's discussions](/os-gh/GHScript/discussions).
